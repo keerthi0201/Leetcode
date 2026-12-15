@@ -9,6 +9,7 @@
 | [0217-contains-duplicate](https://github.com/keerthi0201/Leetcode/tree/main/0217-contains-duplicate/) | Easy |
 | [0268-missing-number](https://github.com/keerthi0201/Leetcode/tree/main/0268-missing-number/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/keerthi0201/Leetcode/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [1472-design-browser-history](https://github.com/keerthi0201/Leetcode/tree/main/1472-design-browser-history/) | Medium |
 | [2344-minimum-deletions-to-make-array-divisible](https://github.com/keerthi0201/Leetcode/tree/main/2344-minimum-deletions-to-make-array-divisible/) | Hard |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -82,6 +83,7 @@
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1472-design-browser-history](https://github.com/keerthi0201/Leetcode/tree/main/1472-design-browser-history/) | Medium |
 | [1603-design-parking-system](https://github.com/keerthi0201/Leetcode/tree/main/1603-design-parking-system/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
@@ -99,4 +101,20 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2344-minimum-deletions-to-make-array-divisible](https://github.com/keerthi0201/Leetcode/tree/main/2344-minimum-deletions-to-make-array-divisible/) | Hard |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1472-design-browser-history](https://github.com/keerthi0201/Leetcode/tree/main/1472-design-browser-history/) | Medium |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1472-design-browser-history](https://github.com/keerthi0201/Leetcode/tree/main/1472-design-browser-history/) | Medium |
+## Doubly-Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1472-design-browser-history](https://github.com/keerthi0201/Leetcode/tree/main/1472-design-browser-history/) | Medium |
+## Data Stream
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1472-design-browser-history](https://github.com/keerthi0201/Leetcode/tree/main/1472-design-browser-history/) | Medium |
 <!---LeetCode Topics End-->
